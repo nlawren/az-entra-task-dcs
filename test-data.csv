@@ -1,0 +1,2 @@
+group_name,description,mail_nickname,group_type,assignable_to_role,owner_upn,members_upns
+SG-App-001-Readers,Read access for an application,sgapp001readers,Security,false,owner1@example.com,"user1@example.com;user2@example.com"

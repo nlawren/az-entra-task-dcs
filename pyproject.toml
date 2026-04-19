@@ -1,0 +1,17 @@
+[project]
+name = "az-entra-task-dcs"
+version = "0.1.0"
+description = "Scripts to validate and PIV Azure Entra group creation"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "msal>=1.36.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+]
+
+[dependency-groups]
+dev = [
+    "prek>=0.3.9",
+    "ruff>=0.15.11",
+]
